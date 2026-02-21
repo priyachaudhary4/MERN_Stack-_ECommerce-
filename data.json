@@ -1,0 +1,354 @@
+[
+  {
+    "name": "Wireless Bluetooth Headphones",
+    "image": "https://images.unsplash.com/photo-1583394838336-acd977736f90",
+    "price": 2499,
+    "description": "Over-ear wireless headphones with deep bass and noise isolation.",
+    "colors": ["Black", "Silver"],
+    "stock": 20
+  },
+  {
+    "name": "Smart Fitness Watch",
+    "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9",
+    "price": 3999,
+    "description": "Fitness smartwatch with heart rate monitor and step tracking.",
+    "colors": ["Black", "Rose Gold"],
+    "stock": 15
+  },
+  {
+    "name": "Gaming Mouse RGB",
+    "image": "https://images.unsplash.com/photo-1610816424533-98b2c3c44e92",
+    "price": 1299,
+    "description": "High precision gaming mouse with customizable RGB lighting.",
+    "colors": ["Black"],
+    "stock": 30
+  },
+  {
+    "name": "Mechanical Keyboard",
+    "image": "https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04",
+    "price": 3499,
+    "description": "Mechanical keyboard with blue switches and backlit keys.",
+    "colors": ["Black", "White"],
+    "stock": 18
+  },
+  {
+    "name": "Laptop Backpack",
+    "image": "https://images.unsplash.com/photo-1585386959984-a41552231693",
+    "price": 1999,
+    "description": "Water-resistant backpack suitable for 15.6-inch laptops.",
+    "colors": ["Grey", "Black"],
+    "stock": 25
+  },
+  {
+    "name": "Portable Power Bank 20000mAh",
+    "image": "https://images.unsplash.com/photo-1609091839311-d5365f9ff1c5",
+    "price": 2199,
+    "description": "High-capacity power bank with fast charging support.",
+    "colors": ["Black", "White"],
+    "stock": 22
+  },
+  {
+    "name": "USB-C Fast Charger",
+    "image": "https://images.unsplash.com/photo-1580910051074-7c33c5cda86b",
+    "price": 999,
+    "description": "Fast USB-C charger compatible with smartphones and tablets.",
+    "colors": ["White"],
+    "stock": 40
+  },
+  {
+    "name": "Noise Cancelling Earbuds",
+    "image": "https://images.unsplash.com/photo-1590658268037-6bf12165a8df",
+    "price": 2999,
+    "description": "True wireless earbuds with active noise cancellation.",
+    "colors": ["Black", "Blue"],
+    "stock": 16
+  },
+  {
+    "name": "Smartphone Tripod Stand",
+    "image": "https://images.unsplash.com/photo-1612810806546-ebbf22b53496",
+    "price": 899,
+    "description": "Adjustable tripod stand for smartphones and cameras.",
+    "colors": ["Black"],
+    "stock": 35
+  },
+  {
+    "name": "4K Action Camera",
+    "image": "https://images.unsplash.com/photo-1508898578281-774ac4893c0c",
+    "price": 5999,
+    "description": "Waterproof action camera with 4K video recording.",
+    "colors": ["Black"],
+    "stock": 10
+  },
+  {
+    "name": "Wireless Charging Pad",
+    "image": "https://images.unsplash.com/photo-1611605698323-b1e99cfd37ea",
+    "price": 1499,
+    "description": "Qi-certified wireless charging pad for smartphones.",
+    "colors": ["Black", "White"],
+    "stock": 28
+  },
+  {
+    "name": "Bluetooth Speaker",
+    "image": "https://images.unsplash.com/photo-1585386959984-a41552231693",
+    "price": 2799,
+    "description": "Portable Bluetooth speaker with rich bass and clear sound.",
+    "colors": ["Red", "Black"],
+    "stock": 14
+  },
+  {
+    "name": "Laptop Cooling Pad",
+    "image": "https://images.unsplash.com/photo-1587202372775-e229f172b9d7",
+    "price": 1599,
+    "description": "Cooling pad with dual fans for gaming laptops.",
+    "colors": ["Black"],
+    "stock": 19
+  },
+  {
+    "name": "Smart LED Desk Lamp",
+    "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c",
+    "price": 1899,
+    "description": "LED desk lamp with touch control and brightness modes.",
+    "colors": ["White"],
+    "stock": 21
+  },
+  {
+    "name": "External SSD 1TB",
+    "image": "https://images.unsplash.com/photo-1628557044797-f21a177c4b0d",
+    "price": 8999,
+    "description": "High-speed external SSD with USB 3.1 support.",
+    "colors": ["Grey"],
+    "stock": 8
+  },
+  {
+    "name": "Webcam Full HD",
+    "image": "https://images.unsplash.com/photo-1612810806546-ebbf22b53496",
+    "price": 2499,
+    "description": "1080p HD webcam for video calls and streaming.",
+    "colors": ["Black"],
+    "stock": 17
+  },
+  {
+    "name": "Wireless Keyboard and Mouse Combo",
+    "image": "https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04",
+    "price": 1999,
+    "description": "Slim wireless keyboard and mouse combo for office use.",
+    "colors": ["Black"],
+    "stock": 24
+  },
+  {
+    "name": "Tablet Stand Holder",
+    "image": "https://images.unsplash.com/photo-1603791440384-56cd371ee9a7",
+    "price": 699,
+    "description": "Adjustable aluminum stand for tablets and phones.",
+    "colors": ["Silver"],
+    "stock": 32
+  },
+  {
+    "name": "Smart Home WiFi Plug",
+    "image": "https://images.unsplash.com/photo-1587574293340-e0011c4e8ec8",
+    "price": 1299,
+    "description": "WiFi-enabled smart plug compatible with Alexa and Google Home.",
+    "colors": ["White"],
+    "stock": 26
+  },
+  {
+    "name": "Noise Isolation Headset",
+    "image": "https://images.unsplash.com/photo-1524678606370-a47ad25cb82a",
+    "price": 1799,
+    "description": "Wired headset with microphone for online meetings.",
+    "colors": ["Black"],
+    "stock": 20
+  },
+  {
+    "name": "Portable Laptop Table",
+    "image": "https://images.unsplash.com/photo-1593642634367-d91a135587b5",
+    "price": 2499,
+    "description": "Foldable laptop table for bed and sofa use.",
+    "colors": ["Brown"],
+    "stock": 12
+  },
+  {
+    "name": "VR Headset",
+    "image": "https://images.unsplash.com/photo-1593508512255-86ab42a8e620",
+    "price": 4999,
+    "description": "Virtual reality headset compatible with smartphones.",
+    "colors": ["Black"],
+    "stock": 9
+  },
+  {
+    "name": "Smartphone Gimbal Stabilizer",
+    "image": "https://images.unsplash.com/photo-1600172454520-134a5428b4b7",
+    "price": 6999,
+    "description": "3-axis gimbal stabilizer for smooth video recording.",
+    "colors": ["Black"],
+    "stock": 7
+  },
+  {
+    "name": "USB Hub Multiport Adapter",
+    "image": "https://images.unsplash.com/photo-1612810806546-ebbf22b53496",
+    "price": 1599,
+    "description": "7-in-1 USB hub with HDMI and card reader support.",
+    "colors": ["Grey"],
+    "stock": 18
+  },
+  {
+    "name": "Apple AirPods Pro (Replica)",
+    "image": "https://images.unsplash.com/photo-1585386959984-a41552231693",
+    "price": 4999,
+    "description": "Wireless earbuds with active noise cancellation and charging case.",
+    "colors": ["White"],
+    "stock": 14
+  },
+  {
+    "name": "Android Smart TV Stick",
+    "image": "https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04",
+    "price": 3499,
+    "description": "Convert any TV into a smart TV with Android OS.",
+    "colors": ["Black"],
+    "stock": 22
+  },
+  {
+    "name": "Laptop Stand Aluminum",
+    "image": "https://images.unsplash.com/photo-1587202372775-e229f172b9d7",
+    "price": 1299,
+    "description": "Ergonomic aluminum laptop stand for desk setup.",
+    "colors": ["Silver"],
+    "stock": 30
+  },
+  {
+    "name": "Wireless Gaming Controller",
+    "image": "https://images.unsplash.com/photo-1593508512255-86ab42a8e620",
+    "price": 2799,
+    "description": "Bluetooth game controller compatible with PC and Android.",
+    "colors": ["Black", "Red"],
+    "stock": 18
+  },
+  {
+    "name": "Smart Door Sensor",
+    "image": "https://images.unsplash.com/photo-1587574293340-e0011c4e8ec8",
+    "price": 999,
+    "description": "Smart sensor for doors and windows with mobile alerts.",
+    "colors": ["White"],
+    "stock": 40
+  },
+  {
+    "name": "WiFi Security Camera",
+    "image": "https://images.unsplash.com/photo-1580894732444-8ecded7900cd",
+    "price": 3599,
+    "description": "Indoor WiFi security camera with night vision.",
+    "colors": ["White"],
+    "stock": 16
+  },
+  {
+    "name": "Smart LED Strip Lights",
+    "image": "https://images.unsplash.com/photo-1557683316-973673baf926",
+    "price": 1499,
+    "description": "RGB LED strip lights with remote and app control.",
+    "colors": ["RGB"],
+    "stock": 35
+  },
+  {
+    "name": "Wireless Presenter Remote",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475",
+    "price": 899,
+    "description": "Presentation remote with laser pointer.",
+    "colors": ["Black"],
+    "stock": 28
+  },
+  {
+    "name": "Portable Hard Drive 2TB",
+    "image": "https://images.unsplash.com/photo-1628557044797-f21a177c4b0d",
+    "price": 6999,
+    "description": "External hard disk for backup and storage.",
+    "colors": ["Black"],
+    "stock": 10
+  },
+  {
+    "name": "USB Rechargeable Desk Fan",
+    "image": "https://images.unsplash.com/photo-1593642532400-2682810df593",
+    "price": 1299,
+    "description": "Compact USB-powered desk fan with silent operation.",
+    "colors": ["White", "Blue"],
+    "stock": 25
+  },
+  {
+    "name": "Wireless Vertical Mouse",
+    "image": "https://images.unsplash.com/photo-1610816424533-98b2c3c44e92",
+    "price": 1599,
+    "description": "Ergonomic vertical mouse for long working hours.",
+    "colors": ["Black"],
+    "stock": 20
+  },
+  {
+    "name": "Mobile Phone Ring Holder",
+    "image": "https://images.unsplash.com/photo-1580910051074-7c33c5cda86b",
+    "price": 299,
+    "description": "360-degree rotating phone ring holder.",
+    "colors": ["Silver", "Gold"],
+    "stock": 50
+  },
+  {
+    "name": "Bluetooth Car FM Transmitter",
+    "image": "https://images.unsplash.com/photo-1612810806546-ebbf22b53496",
+    "price": 1699,
+    "description": "FM transmitter for wireless music and calls in car.",
+    "colors": ["Black"],
+    "stock": 17
+  },
+  {
+    "name": "Smart Body Weight Scale",
+    "image": "https://images.unsplash.com/photo-1585386959984-a41552231693",
+    "price": 2199,
+    "description": "Digital body weight scale with BMI tracking.",
+    "colors": ["Black"],
+    "stock": 13
+  },
+  {
+    "name": "USB LED Monitor Light Bar",
+    "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c",
+    "price": 2499,
+    "description": "Screen-mounted LED light bar for eye comfort.",
+    "colors": ["Black"],
+    "stock": 11
+  },
+  {
+    "name": "Tablet Bluetooth Keyboard",
+    "image": "https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04",
+    "price": 1999,
+    "description": "Slim Bluetooth keyboard for tablets and iPads.",
+    "colors": ["Black"],
+    "stock": 23
+  },
+  {
+    "name": "Laptop Privacy Screen",
+    "image": "https://images.unsplash.com/photo-1593642634367-d91a135587b5",
+    "price": 1799,
+    "description": "Anti-glare privacy screen protector for laptops.",
+    "colors": ["Black"],
+    "stock": 19
+  },
+  {
+    "name": "Noise Meter Sound Level Tester",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475",
+    "price": 2899,
+    "description": "Digital sound level meter for noise testing.",
+    "colors": ["Yellow"],
+    "stock": 7
+  },
+  {
+    "name": "Smart IR Remote Controller",
+    "image": "https://images.unsplash.com/photo-1587574293340-e0011c4e8ec8",
+    "price": 1499,
+    "description": "Control AC, TV, and devices via smartphone.",
+    "colors": ["Black"],
+    "stock": 21
+  },
+  {
+    "name": "Portable Mini Projector",
+    "image": "https://images.unsplash.com/photo-1508898578281-774ac4893c0c",
+    "price": 9999,
+    "description": "Mini LED projector for home entertainment.",
+    "colors": ["White"],
+    "stock": 6
+  }
+]
